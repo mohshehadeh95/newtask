@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MobileSuite" parallel="false">
+
+    <test name="MobileTests">
+        <classes>
+            <class name="tests.mobileTest.APP_Login_pass">
+            <parameter name="Env" value="App"/>
+            <parameter name="username" value="test"/>
+            <parameter name="password" value="test"/>
+            <parameter name="login" value="Yes"/>
+        </class>
+        </classes>
+    </test>
+
+</suite>

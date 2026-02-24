@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="WebSuite" parallel="false">
+
+    <test name="WebTests">
+        <classes>
+            <class name="tests.webTests.SmokeWebTest"/>
+        </classes>
+    </test>
+
+</suite>
